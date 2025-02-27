@@ -23,7 +23,7 @@ Hier erfährst du, wie du *Joey's Slimeventure* spielst.
 - **Angriff**: Linke Maustaste
 - **Sprung**: Leertaste
 - **Leuchten an/aus**: F
-- **Inventar öffnen**: I (noch nicht vorhanden)
+- **Inventar öffnen**: I
 - **Pause-Menü**: Esc
 
 ### Ziel des Spiels
