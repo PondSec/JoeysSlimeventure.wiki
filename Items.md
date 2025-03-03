@@ -3,7 +3,7 @@
 In diesem Wiki findest du eine Übersicht aller Items im Spiel, die verschiedenen Wahrscheinlichkeiten, mit denen sie erscheinen, und wie man sie erhalten kann.
 
 ## 1. Gold Nugget
-![Gold Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/FeatureBranch/Game%20Wiki/Items/gold_nugget.png)
+![Gold Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/gold_nugget.png)
 
 **Wahrscheinlichkeit:** 20%
 
@@ -13,7 +13,7 @@ Gold Nuggets können durch das Schmelzen von Golderz gewonnen werden, das durch 
 ---
 
 ## 2. Iron Nugget
-![Iron Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/FeatureBranch/Game%20Wiki/Items/iron_nugget.png)
+![Iron Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/iron_nugget.png)
 
 **Wahrscheinlichkeit:** 35%
 
@@ -23,7 +23,7 @@ Iron Nuggets erhältst du, indem du Eisenerz abbaut oder durch den Handel mit NP
 ---
 
 ## 3. Copper Nugget
-![Copper Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/FeatureBranch/Game%20Wiki/Items/copper_nugget.png)
+![Copper Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/copper_nugget.png)
 
 **Wahrscheinlichkeit:** 45%
 
@@ -33,7 +33,9 @@ Kupfer Nuggets lassen sich aus Kupfererz gewinnen, das du durch Minen oder durch
 ---
 
 ## 4. Bat Claw
-![Bat Claw](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/FeatureBranch/Game%20Wiki/Items/bat_claw.png)
+![Bat Claw](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/bat_claw.png)
+***
+
 
 **Wahrscheinlichkeit:** 10%
 
