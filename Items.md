@@ -1,6 +1,6 @@
 # Items in Joey's Slimeventure
 
-In diesem Wiki findest du eine Übersicht aller Items im Spiel, die verschiedenen Wahrscheinlichkeiten, mit denen sie erscheinen, und wie man sie erhalten kann.
+In diesem Wiki findest du eine Übersicht aller Items im Spiel, die durch das Töten des Mobs *Bat* droppen können. Beachte, dass es eine 54% Wahrscheinlichkeit gibt, dass beim Töten des Bat-Mobs **nichts** dropt.
 
 ## 1. Gold Nugget
 ![Gold Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/gold_nugget.png)
@@ -8,7 +8,7 @@ In diesem Wiki findest du eine Übersicht aller Items im Spiel, die verschiedene
 **Wahrscheinlichkeit:** 2%
 
 **Wie man es erhält:**  
-Gold Nuggets können durch das Schmelzen von Golderz gewonnen werden, das durch Minen oder Erkundung der Goldminen gefunden wird. Du kannst sie auch durch das Besiegen von bestimmten Gegnern in Goldreichen Gebieten erhalten.
+Gold Nuggets können durch das Töten des Bat-Mobs erhalten werden. Es gibt eine geringe Chance, dass das Gold Nugget nach einem Sieg über das Bat fallen gelassen wird.
 
 ---
 
@@ -18,7 +18,7 @@ Gold Nuggets können durch das Schmelzen von Golderz gewonnen werden, das durch 
 **Wahrscheinlichkeit:** 8%
 
 **Wie man es erhält:**  
-Iron Nuggets erhältst du, indem du Eisenerz abbaut oder durch den Handel mit NPCs, die dich mit verschiedenen Ressourcen versorgen. Auch das Besiegen von Gegnern in Eisenminen kann dir diese Nuggets einbringen.
+Iron Nuggets können ebenfalls durch das Töten von Bats erhalten werden. Die Wahrscheinlichkeit, dass ein Iron Nugget fällt, liegt bei 8%.
 
 ---
 
@@ -28,21 +28,26 @@ Iron Nuggets erhältst du, indem du Eisenerz abbaut oder durch den Handel mit NP
 **Wahrscheinlichkeit:** 22%
 
 **Wie man es erhält:**  
-Kupfer Nuggets lassen sich aus Kupfererz gewinnen, das du durch Minen oder durch die Erkundung von Kupferminen findest. Auch einige Gegner in diesen Gebieten lassen Kupfer Nuggets fallen.
+Kupfer Nuggets droppen nach dem Besiegen von Bats. Diese haben eine deutlich höhere Wahrscheinlichkeit, als andere Items.
 
 ---
 
 ## 4. Bat Claw
 ![Bat Claw](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/bat_claw.png)
-***
-
 
 **Wahrscheinlichkeit:** 12%
 
 **Wie man es erhält:**  
-Bat Claws werden von Fledermäusen in dunklen Höhlen oder Ruinen hinterlassen. Diese können nach einem Kampf gegen die Fledermäuse eingesammelt werden.
+Bat Claws können nach dem Töten eines Bats erhalten werden. Es gibt eine moderate Chance, dass der Mob diesen Gegenstand fallen lässt.
 
 ---
 
-## Zusammenfassung
-Die Items in *Joey's Slimeventure* sind eine wertvolle Ressource, die dir dabei hilft, verschiedene Herausforderungen im Spiel zu meistern. Stelle sicher, dass du regelmäßig die Minen und das Umfeld erkundest, um diese wertvollen Materialien zu sammeln.
+## Drop-Chancen Zusammenfassung:
+- **Nichts:** 54%
+- **Gold Nugget:** 2%
+- **Iron Nugget:** 8%
+- **Copper Nugget:** 22%
+- **Bat Claw:** 12%
+
+## Fazit:
+Die Items in *Joey's Slimeventure* sind nützlich und können beim Besiegen des Bat-Mobs gesammelt werden. Achte darauf, dass du häufig gegen Bats kämpfst, um diese wertvollen Items zu erhalten. Doch sei darauf vorbereitet, dass es auch mal vorkommen kann, dass du nichts bekommst.
