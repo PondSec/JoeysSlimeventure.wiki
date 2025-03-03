@@ -1,1 +1,0 @@
-![](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Assets/Items/gold_nugget.png)
