@@ -2,7 +2,18 @@
 
 In diesem Wiki findest du eine Übersicht aller Items im Spiel, die durch das Töten des Mobs *Bat* droppen können. Beachte, dass es eine 54% Wahrscheinlichkeit gibt, dass beim Töten des Bat-Mobs **nichts** dropt.
 
-## 1. Gold Nugget
+## 1. Bat
+![Bat](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Mobs/bat.png)
+
+**HP:** 50  
+**Schaden:** 10-15 (mit 10% Chance für einen kritischen Treffer, der 24-30 Schaden verursacht)
+
+**Wie man es begegnet:**  
+Der *Bat* ist ein häufiger Mob, der in dunklen Höhlen und Ruinen auftaucht. Du kannst ihn in vielen Bereichen des Spiels finden. 
+
+---
+
+## 2. Gold Nugget
 ![Gold Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/gold_nugget.png)
 
 **Wahrscheinlichkeit:** 2%
@@ -12,7 +23,7 @@ Gold Nuggets können durch das Töten des Bat-Mobs erhalten werden. Es gibt eine
 
 ---
 
-## 2. Iron Nugget
+## 3. Iron Nugget
 ![Iron Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/iron_nugget.png)
 
 **Wahrscheinlichkeit:** 8%
@@ -22,7 +33,7 @@ Iron Nuggets können ebenfalls durch das Töten von Bats erhalten werden. Die Wa
 
 ---
 
-## 3. Copper Nugget
+## 4. Copper Nugget
 ![Copper Nugget](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/copper_nugget.png)
 
 **Wahrscheinlichkeit:** 22%
@@ -32,7 +43,7 @@ Kupfer Nuggets droppen nach dem Besiegen von Bats. Diese haben eine deutlich hö
 
 ---
 
-## 4. Bat Claw
+## 5. Bat Claw
 ![Bat Claw](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/bat_claw.png)
 
 **Wahrscheinlichkeit:** 12%
