@@ -53,12 +53,24 @@ Bat Claws können nach dem Töten eines Bats erhalten werden. Es gibt eine moder
 
 ---
 
+## 6. Bat Artefact
+![Bat Artefact](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/bat_artefact.png)
+
+**Wahrscheinlichkeit:** 0.05%
+
+**Wie man es erhält:**  
+Bat Artefact können nach dem Töten eines Bats erhalten werden. Es gibt eine extrem geringe Chance, dass der Mob diesen Gegenstand fallen lässt.
+Beim ablegen in das Inventar erhält der Spieler 15% zusätzliche Lebenspunkte.
+
+---
+
 ## Drop-Chancen Zusammenfassung:
 - **Nichts:** 54%
 - **Gold Nugget:** 2%
 - **Iron Nugget:** 8%
 - **Copper Nugget:** 22%
 - **Bat Claw:** 12%
+- **Bat Artefact:** 0.05%
 
 ## Fazit:
 Die Items in *Joey's Slimeventure* sind nützlich und können beim Besiegen des Bat-Mobs gesammelt werden. Achte darauf, dass du häufig gegen Bats kämpfst, um diese wertvollen Items zu erhalten. Doch sei darauf vorbereitet, dass es auch mal vorkommen kann, dass du nichts bekommst.
