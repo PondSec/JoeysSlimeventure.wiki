@@ -60,7 +60,7 @@ Bat Claws können nach dem Töten eines Bats erhalten werden. Es gibt eine moder
 
 **Wie man es erhält:**  
 Bat Artefact können nach dem Töten eines Bats erhalten werden. Es gibt eine sehr geringe Chance, dass der Mob diesen Gegenstand fallen lässt.
-Beim ablegen in das Inventar erhält der Spieler 15% zusätzliche Lebenspunkte.
+Beim ablegen in das Inventar erhält der Spieler 25% zusätzliche Lebenspunkte.
 
 ---
 
