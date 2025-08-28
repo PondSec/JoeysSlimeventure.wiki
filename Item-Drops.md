@@ -60,11 +60,10 @@ Kupfer Nuggets droppen nach dem Besiegen von Bats. Sie sind vergleichsweise häu
 ## 5. Bat Claw
 ![Bat Claw](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/bat_claw.png)
 
-**Wurfschaden:** 10
 **Wahrscheinlichkeit:** 8%
 
 **Beschreibung:**  
-Bat Claws sind scharfe Krallen, die aus den Fledermaus-Gegnern gewonnen werden. Sie können für bestimmte Nahkampfwaffen oder spezielle Artefakte verwendet werden.
+Bat Claws sind scharfe Krallen, die aus den Fledermaus-Gegnern gewonnen werden. Sie können für bestimmte Nahkampfwaffen oder spezielle Artefakte verwendet werden. Wirfst du diesen Gegenstand auf Gegner erhalten sie 10 Schadenspunkte.
 
 **Wie man es erhält:**  
 Bat Claws können nach dem Töten eines Bats erhalten werden. Sie sind nicht die häufigsten, aber auch nicht extrem selten.
