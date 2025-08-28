@@ -60,6 +60,7 @@ Kupfer Nuggets droppen nach dem Besiegen von Bats. Sie sind vergleichsweise häu
 ## 5. Bat Claw
 ![Bat Claw](https://github.com/JoshuaPondStudios/JoeysSlimeventure/blob/main/Game%20Wiki/Items/bat_claw.png)
 
+**Wurfschaden:** 10
 **Wahrscheinlichkeit:** 8%
 
 **Beschreibung:**  
@@ -80,7 +81,7 @@ Das Bat Artefact ist ein mysteriöses Relikt, das von besonders alten und mächt
 
 **Wie man es erhält:**  
 Das Bat Artefact kann nach dem Töten eines Bats erhalten werden. Aufgrund seiner extrem niedrigen Drop-Chance ist es ein seltener und wertvoller Gegenstand.  
-Beim Ablegen in das Inventar erhält der Spieler 25% zusätzliche Lebenspunkte.
+Beim Ablegen in das Inventar erhält der Spieler 10% zusätzliche Crit Chance sowie Crit Damage. und 20% mehr Normalen Damage Bonus.
 
 ---
 
